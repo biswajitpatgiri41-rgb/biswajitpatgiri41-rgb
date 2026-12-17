@@ -61,9 +61,31 @@ A creator-focused platform designed to connect creative talent with editing work
 
 ---
 
+## Additional Projects & Experiments
+
+### [Nexus Health AI — Clinical Data Normalization](https://github.com/biswajitpatgiri41-rgb/AI-Medical-Assistant)
+
+An exploratory healthcare technology project focused on extracting structured information from clinical documents, mapping data to healthcare standards, and supporting administrative claim-review workflows. This is a software project, not a clinical decision-making or diagnostic system.
+
+Python · OCR · Streamlit · FHIR R4 · Data Processing
+
+### [Economics Indicator Dashboard](https://github.com/biswajitpatgiri41-rgb/Economics-Dashboard)
+
+An interactive dashboard for exploring and comparing economic indicators such as GDP, inflation, unemployment, and interest rates across countries and years.
+
+Python · Streamlit · Plotly · Pandas
+
+### [Sales Prediction](https://github.com/biswajitpatgiri41-rgb/Sales-Prediction)
+
+A machine-learning learning project exploring historical sales data, preprocessing, visualization, prediction, and evaluation with common regression metrics.
+
+Python · Pandas · NumPy · Matplotlib · scikit-learn
+
+---
+
 ## Technical Skills & Tools
 
-**Languages**
+**Languages — used and currently developing**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
@@ -72,7 +94,7 @@ A creator-focused platform designed to connect creative talent with editing work
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-**AI / ML & Data Science**
+**AI / ML & Data Science — tools and frameworks**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
@@ -82,7 +104,7 @@ A creator-focused platform designed to connect creative talent with editing work
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
 
-**Backend & Web Engineering**
+**Backend & Web Engineering — technologies explored across projects**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
@@ -90,7 +112,7 @@ A creator-focused platform designed to connect creative talent with editing work
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-**Databases, Developer Tools & Deployment**
+**Databases, Developer Tools & Deployment — project toolkit**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
@@ -100,6 +122,14 @@ A creator-focused platform designed to connect creative talent with editing work
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+## Collaboration & Open Source
+
+I welcome collaboration on practical AI/ML applications, developer tools, data-intensive software, privacy-aware agents, and beginner-friendly open-source projects.
+
+- Explore my [public repositories](https://github.com/biswajitpatgiri41-rgb?tab=repositories).
+- Check project documentation and open issues before contributing.
+- For collaboration, open a GitHub issue or discussion in the relevant repository.
 
 ## Currently Exploring
 
