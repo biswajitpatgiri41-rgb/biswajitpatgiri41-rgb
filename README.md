@@ -107,17 +107,33 @@ Git · GitHub · Open Source
 - Deep learning and NLP research with reproducible experiments
 - Production-minded backend architecture, testing, CI/CD, and deployment
 
-## GitHub Statistics
+## ⟢ GITHUB // SYSTEM TELEMETRY
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=biswajitpatgiri41-rgb&show_icons=true&hide_border=true&theme=transparent)
+[![SYSTEM](https://img.shields.io/badge/SYSTEM-ONLINE-00F5D4?style=for-the-badge&labelColor=080D16)](https://github.com/biswajitpatgiri41-rgb)
+[![MODE](https://img.shields.io/badge/PROFILE-ENGINEERING-FF315A?style=for-the-badge&labelColor=080D16)](https://github.com/biswajitpatgiri41-rgb)
+[![SIGNAL](https://img.shields.io/badge/ACTIVITY-LIVE-00A8FF?style=for-the-badge&labelColor=080D16)](https://github.com/biswajitpatgiri41-rgb?tab=overview)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=biswajitpatgiri41-rgb&hide_border=true&theme=transparent)
+### `01 / CORE METRICS`
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=biswajitpatgiri41-rgb&layout=compact&hide_border=true&theme=transparent)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=biswajitpatgiri41-rgb&show_icons=true&hide_border=true&bg_color=080D16&title_color=00F5D4&text_color=9CB3C9&icon_color=FF315A&ring_color=00A8FF&include_all_commits=true)
+
+### `02 / CONTRIBUTION ENGINE`
+
+![GitHub Streak](https://streak-stats.demolab.com?user=biswajitpatgiri41-rgb&hide_border=true&background=080D16&ring=00F5D4&fire=FF315A&currStreakLabel=00F5D4&sideLabels=9CB3C9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=60758A&stroke=1B3448)
+
+### `03 / LANGUAGE MATRIX`
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=biswajitpatgiri41-rgb&layout=compact&hide_border=true&bg_color=080D16&title_color=00F5D4&text_color=9CB3C9)
+
+### `04 / ACTIVITY SIGNAL`
+
+[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=biswajitpatgiri41-rgb&bg_color=080D16&color=9CB3C9&line=00F5D4&point=FF315A&area=true&hide_border=true)](https://github.com/biswajitpatgiri41-rgb)
 
 </div>
+
+<sub>◈ TELEMETRY NOTE: Statistics are fetched dynamically from GitHub and third-party stats services. Updates may be delayed by service caching.</sub>
 
 ---
 
