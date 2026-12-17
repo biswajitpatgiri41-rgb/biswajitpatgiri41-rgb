@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Mrigang Biswajit — AI and Software Engineering</title>
+  <desc id="desc">A futuristic dark technology banner with neon green and cyan circuit lines and a minimal robotic core.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05090c"/><stop offset=".55" stop-color="#101820"/><stop offset="1" stop-color="#07130d"/></linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39ff14"/><stop offset="1" stop-color="#00e5ff"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#39ff14" stop-opacity=".24"/><stop offset="1" stop-color="#39ff14" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#7ca58d" stroke-opacity=".12" stroke-width="1"/></pattern>
+    <filter id="soft"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <ellipse cx="950" cy="175" rx="270" ry="210" fill="url(#glow)"/>
+  <g fill="none" stroke="url(#neon)" stroke-width="2" opacity=".75">
+    <path d="M0 68H170L205 103H320"/><path d="M0 292H130L168 254H285"/>
+    <path d="M1200 72H1085L1050 107H1005"/><path d="M1200 292H1100L1060 252H1005"/>
+    <path d="M80 0V42L105 67"/><path d="M1120 360V320L1095 295"/>
+  </g>
+  <g fill="#39ff14"><circle cx="320" cy="103" r="4"/><circle cx="285" cy="254" r="4"/><circle cx="1005" cy="107" r="4"/><circle cx="1005" cy="252" r="4"/></g>
+  <g transform="translate(920 180)">
+    <circle r="118" fill="#07120e" stroke="#39ff14" stroke-opacity=".3" stroke-width="2"/>
+    <circle r="100" fill="none" stroke="#39ff14" stroke-opacity=".25" stroke-dasharray="5 10" stroke-width="2"/>
+    <path d="M-72 -40L-55 -76H55L72 -40V42L48 76H-48L-72 42Z" fill="#111f24" stroke="url(#neon)" stroke-width="3"/>
+    <path d="M-42 -14H-18L-8 -2H8L18 -14H42" fill="none" stroke="#39ff14" stroke-width="3"/>
+    <rect x="-43" y="8" width="28" height="18" rx="5" fill="#39ff14" opacity=".9"/>
+    <rect x="15" y="8" width="28" height="18" rx="5" fill="#00e5ff" opacity=".9"/>
+    <path d="M-24 49H24M-12 60H12" stroke="#7ceca0" stroke-width="3" stroke-linecap="round"/>
+    <path d="M0 -76V-96M-82 0H-98M82 0H98" stroke="#39ff14" stroke-width="3"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="78" y="126" fill="#8aa69a" font-size="18" letter-spacing="6">AI / ML  •  SOFTWARE ENGINEERING  •  RESEARCH</text>
+    <text x="74" y="195" fill="#f2fff6" font-size="58" font-weight="700" letter-spacing="1">MRIGANG BISWAJIT</text>
+    <rect x="78" y="222" width="390" height="3" rx="2" fill="url(#neon)"/>
+    <text x="78" y="265" fill="#b4c9bd" font-size="22" letter-spacing="2">BUILDING INTELLIGENT SYSTEMS</text>
+    <text x="78" y="300" fill="#6f8b7d" font-size="14" letter-spacing="3">LEARN  /  ENGINEER  /  CONTRIBUTE</text>
+  </g>
+  <path d="M0 340H1200" stroke="url(#neon)" stroke-opacity=".7" stroke-width="2"/>
+</svg>
