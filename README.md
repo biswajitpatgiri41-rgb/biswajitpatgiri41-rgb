@@ -133,7 +133,7 @@ A creator-focused platform designed to connect creative talent with editing work
 
 ### `04 / ACTIVITY SIGNAL`
 
-[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=biswajitpatgiri41-rgb&bg_color=080D16&color=9CB3C9&line=00F5D4&point=FF315A&area=true&hide_border=true)](https://github.com/biswajitpatgiri41-rgb)
+[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=biswajitpatgiri41-rgb&bg_color=07130D&color=9BE7B0&line=39FF14&point=7CFF6B&area=true&hide_border=true)](https://github.com/biswajitpatgiri41-rgb)
 
 </div>
 
