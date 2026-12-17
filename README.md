@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Biswajit Patgiri
+# Mrigang Biswajit
 
 ### AI/ML Engineer | LLM & Agentic AI Developer | Software Engineer
 
