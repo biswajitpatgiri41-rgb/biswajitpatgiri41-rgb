@@ -2,6 +2,8 @@
 
 <div align="center">
 
+![Mrigang Biswajit — AI/ML and Software Engineering](./profile-banner.svg)
+
 # Mrigang Biswajit
 
 ### AI/ML Engineer | LLM & Agentic AI Developer | Software Engineer
