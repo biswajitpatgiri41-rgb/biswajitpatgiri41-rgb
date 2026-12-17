@@ -51,11 +51,13 @@ An experimental privacy-focused browser-agent project exploring local page perce
 
 AI Agents · Browser Automation · Privacy Engineering · Python
 
-### [OpenContribution](https://github.com/biswajitpatgiri41-rgb/OpenContribution)
+### [EDIT CULTURE — Creator Services Platform](https://edit-culture.vercel.app)
 
-A practical repository for strengthening Git/GitHub workflows and building an open-source contribution habit.
+A creator-focused platform designed to connect creative talent with editing work. It brings together creator onboarding and portfolios, client enquiries, task assignment, project checkpoints, admin operations, and creator payment workflows.
 
-Git · GitHub · Open Source
+**Focus:** Next.js · TypeScript · Supabase · PostgreSQL · Authentication · Role-Based Access Control · Vercel
+
+[Visit Edit Culture →](https://edit-culture.vercel.app) · [View source repository (private) →](https://github.com/biswajitpatgiri41-rgb/EDIT-CULTURE)
 
 ---
 
