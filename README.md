@@ -1,18 +1,130 @@
-# 💫 About Me:
-I am a Data Scientist driven by the intersection of Quantitative Economics and Strategic Management. Currently, I am pursuing a unique dual academic path: a BS in Economics from IIT Patna and an MBA from IIM Bodhgaya. This combination allows me to not only build complex analytical models but also understand the underlying economic drivers and business impact of the data.<br><br>With a strong foundation in data science and independent study in the field, I specialize in transforming raw data into actionable insights. My technical toolkit includes:<br><br>Languages: Python (Pandas, NumPy, Scikit-learn), C, SQL.<br><br>Projects: I’ve developed an Economics Dashboard, Sales Prediction models, and a Movie Recommendation system, all of which are hosted on my GitHub.
+<!-- Professional GitHub profile README -->
 
+<div align="center">
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/__iit__biswajit___20) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Biswajit Patgiri) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:samirpatgiri09@gmail.com) 
+# Biswajit Patgiri
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Framework7](https://img.shields.io/badge/framework7-%23EE350F.svg?style=for-the-badge&logo=framework7&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Ant](https://img.shields.io/badge/Apache%20Ant-A81C7D?style=for-the-badge&logo=Apache%20Ant&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=biswajitpatgiri41-rgb&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=biswajitpatgiri41-rgb&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=biswajitpatgiri41-rgb&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### AI/ML Engineer | LLM & Agentic AI Developer | Software Engineer
+
+**Engineering intelligent systems. Building reliable software. Exploring the frontier of AI.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-biswajitpatgiri41--rgb-181717?style=for-the-badge&logo=github)](https://github.com/biswajitpatgiri41-rgb)
+[![Open Source](https://img.shields.io/badge/Open%20Source-Explore%20My%20Work-2ea44f?style=for-the-badge&logo=github)](https://github.com/biswajitpatgiri41-rgb?tab=repositories)
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=biswajitpatgiri41-rgb&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About Me
+
+I am a software developer and AI/ML enthusiast pursuing a **BS in Economics at IIT Patna** alongside an **MBA pathway with IIM Bodh Gaya**. I enjoy working across the AI engineering stack — from understanding machine learning fundamentals and experimenting with modern LLM architectures to building APIs, data-intensive applications, and deployable software systems.
+
+My goal is to develop a strong engineering and research foundation in **machine learning, deep learning, natural language processing, generative AI, and intelligent agents**, while applying sound software engineering principles to real-world problems.
+
+### Areas of Focus
+
+- **Machine Learning & Deep Learning** — model development, evaluation, feature engineering, neural networks, and experimentation.
+- **NLP & Large Language Models** — tokenization, embeddings, transformers, attention, RAG, inference, and LLM-powered applications.
+- **Agentic AI** — tool calling, multi-step workflows, agent orchestration, MCP, and human-in-the-loop systems.
+- **AI Engineering** — model/API integration, data pipelines, evaluation, observability, and practical deployment.
+- **Backend & Systems Development** — Python services, REST APIs, databases, authentication, testing, and scalable application design.
+- **Applied Research** — translating ideas into experiments, prototypes, measurable results, and reproducible implementations.
+- **Open Source** — collaborative development, Git/GitHub workflows, and community contribution.
+
+## Selected Projects
+
+### [ARTHA — AI-Powered Research Platform](https://github.com/biswajitpatgiri41-rgb/Artha_Ai)
+
+A research-oriented platform bringing together economic and data analysis workflows, forecasting, backtesting, scenario exploration, and an AI-assisted research experience.
+
+Python · FastAPI · Data Science · Forecasting · LLM Applications
+
+### [INSIGHTLAB — Data Exploration Workspace](https://github.com/biswajitpatgiri41-rgb/INSIGHTLAB)
+
+A data analysis workspace designed for dataset ingestion, profiling, data-quality checks, statistical summaries, and interactive visual exploration.
+
+Next.js · TypeScript · Python · FastAPI · Data Analytics
+
+### [Browser Privacy Agent](https://github.com/biswajitpatgiri41-rgb/Browser_privacy_agent)
+
+An experimental privacy-focused browser-agent project exploring local page perception, sensitive-data detection and redaction, privacy verification, and controlled agent actions.
+
+AI Agents · Browser Automation · Privacy Engineering · Python
+
+### [OpenContribution](https://github.com/biswajitpatgiri41-rgb/OpenContribution)
+
+A practical repository for strengthening Git/GitHub workflows and building an open-source contribution habit.
+
+Git · GitHub · Open Source
+
+---
+
+## Technical Skills & Tools
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+
+**AI / ML & Data Science**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
+
+**Backend & Web Engineering**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+
+**Databases, Developer Tools & Deployment**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+## Currently Exploring
+
+- Transformer internals, attention mechanisms, and efficient LLM inference
+- Building and evaluating RAG pipelines and LLM-powered applications
+- Reliable tool-using agents, MCP integrations, and agent workflows
+- Deep learning and NLP research with reproducible experiments
+- Production-minded backend architecture, testing, CI/CD, and deployment
+
+## GitHub Statistics
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=biswajitpatgiri41-rgb&show_icons=true&hide_border=true&theme=transparent)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=biswajitpatgiri41-rgb&hide_border=true&theme=transparent)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=biswajitpatgiri41-rgb&layout=compact&hide_border=true&theme=transparent)
+
+</div>
+
+---
+
+<div align="center">
+
+**Think deeply. Build carefully. Keep learning.**
+
+*Turning ideas into working systems, one commit at a time.*
+
+</div>
