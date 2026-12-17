@@ -115,9 +115,11 @@ Git · GitHub · Open Source
 [![MODE](https://img.shields.io/badge/PROFILE-ENGINEERING-FF315A?style=for-the-badge&labelColor=080D16)](https://github.com/biswajitpatgiri41-rgb)
 [![SIGNAL](https://img.shields.io/badge/ACTIVITY-LIVE-00A8FF?style=for-the-badge&labelColor=080D16)](https://github.com/biswajitpatgiri41-rgb?tab=overview)
 
-### `01 / CORE METRICS`
+### `01 / PROFILE OVERVIEW`
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=biswajitpatgiri41-rgb&show_icons=true&hide_border=true&bg_color=080D16&title_color=00F5D4&text_color=9CB3C9&icon_color=FF315A&ring_color=00A8FF&include_all_commits=true)
+[![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=biswajitpatgiri41-rgb&theme=github_dark)](https://github.com/biswajitpatgiri41-rgb)
+
+<sub>Profile overview is provided by an independent statistics service; its refresh timing may differ from GitHub.</sub>
 
 ### `02 / CONTRIBUTION ENGINE`
 
