@@ -47,6 +47,12 @@ A data analysis workspace designed for dataset ingestion, profiling, data-qualit
 
 Next.js · TypeScript · Python · FastAPI · Data Analytics
 
+### [ARCHON — LLM Gateway & AI Infrastructure](https://github.com/biswajitpatgiri41-rgb/ARCHON)
+
+An early-stage LLM gateway platform exploring organization workspaces, provider connections, model routing, failover, privacy guardrails, request observability, and evaluation workflows.
+
+TypeScript · Cloudflare Workers · Hono · D1 · Better Auth · LLM Gateway
+
 ### [Browser Privacy Agent](https://github.com/biswajitpatgiri41-rgb/Browser_privacy_agent)
 
 An experimental privacy-focused browser-agent project exploring local page perception, sensitive-data detection and redaction, privacy verification, and controlled agent actions.
